@@ -10,7 +10,7 @@
 // If neither Telegram nor the Sheet accepts the request, this answers with an
 // error and the page falls back to sending it on WhatsApp, so nothing is lost.
 
-const PACKAGES = new Set(["Standard Package - LKR 385,000", "Premium Package - LKR 600,000", "Not sure yet"]);
+const PACKAGES = new Set(["Premium Package - LKR 450,000", "Elite Package - LKR 575,000", "Not sure yet"]);
 const CALL_TIMES = new Set(["10:00 AM", "12:00 PM", "4:00 PM", "8:00 PM", "Any time"]);
 const TRAVELLERS = new Set(["1", "2", "3", "4", "5", "6+"]);
 const ALLOWED_HOSTS = new Set(["www.rahathtours.com", "rahathtours.com"]);

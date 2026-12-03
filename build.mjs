@@ -7,7 +7,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 
 // Bump this when index.css or index.js changes so browsers fetch the new files.
-const VERSION = "20261117-lenis";
+const VERSION = "20261203-jan";
 
 // The smooth-scrolling library in vendor/lenis/. Change this if you replace it.
 const LENIS_VERSION = "1.3.27";
@@ -20,7 +20,7 @@ const pages = [
     path: "/",
     ogimage: "photos/og-home.jpg",
     title: "Umrah Tours from Sri Lanka | Rahath Tours &amp; Travels",
-    description: "Umrah group tours from Sri Lanka. Our next group leaves on 16 December 2026. Standard and Premium packages with a guide, hotels, transport and meals.",
+    description: "Umrah group tours from Sri Lanka. Our next group leaves on 13 January 2027. Premium and Elite packages with a guide, hotels, transport and meals.",
   },
   {
     output: "packages.html",
@@ -28,8 +28,8 @@ const pages = [
     nav: "packages",
     path: "/packages",
     ogimage: "photos/og-packages.jpg",
-    title: "Umrah Packages 2026 | Rahath Tours &amp; Travels",
-    description: "Standard (LKR 385,000) and Premium (LKR 600,000) Umrah packages from Sri Lanka. The group leaves 16 December 2026 with hotels, transport, meals and a guide.",
+    title: "Umrah Packages 2027 | Rahath Tours &amp; Travels",
+    description: "Premium (LKR 450,000) and Elite (LKR 575,000) Umrah packages from Sri Lanka. The group leaves 13 January 2027 with hotels, transport, meals and a guide.",
   },
   {
     output: "about.html",
@@ -58,7 +58,7 @@ const pages = [
     lang: "ta",
     ogimage: "photos/og-packages.jpg",
     title: "உம்ரா பயணம் தமிழில் | Rahath Tours &amp; Travels",
-    description: "இலங்கையிலிருந்து உம்ரா: ஸ்டாண்டர்ட் LKR 385,000, பிரீமியம் LKR 600,000. 10–11 நாட்கள், ஹரமுக்கு அருகில் ஹோட்டல், விமானம் அடங்கும். தெஹிவளை அலுவலகம்.",
+    description: "இலங்கையிலிருந்து உம்ரா: பிரீமியம் LKR 450,000, எலைட் LKR 575,000. 10–11 நாட்கள், ஹரமுக்கு அருகில் ஹோட்டல், விமானம் அடங்கும். தெஹிவளை அலுவலகம்.",
   },
   {
     // Vercel serves 404.html for any unknown address, at any depth, so this

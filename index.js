@@ -110,10 +110,10 @@ if (mobileCta) {
 // ================= HERO REAL-TIME COUNTDOWN =================
 
 // Change these two values whenever the next Umrah departure changes.
-const heroCountdownMonth = "16 December 2026";
+const heroCountdownMonth = "13 January 2027";
 
 // Use Sri Lanka time format: YYYY-MM-DDTHH:MM:SS+05:30
-const heroDepartureDate = "2026-12-16T08:00:00+05:30";
+const heroDepartureDate = "2027-01-13T08:00:00+05:30";
 
 const departureMonth = document.getElementById("departureMonth");
 const heroCountdownCard = document.querySelector(".hero-countdown-card");
@@ -360,8 +360,8 @@ const leadConfirmationWhatsApp = document.getElementById("leadConfirmationWhatsA
 
 const rahathWhatsAppNumber = "94725329242";
 const allowedPackages = new Set([
-  "Standard Package - LKR 385,000",
-  "Premium Package - LKR 600,000",
+  "Premium Package - LKR 450,000",
+  "Elite Package - LKR 575,000",
   "Not sure yet",
 ]);
 const allowedCallTimes = new Set(["10:00 AM", "12:00 PM", "4:00 PM", "8:00 PM", "Any time"]);
@@ -800,11 +800,13 @@ if (bookingForm && formSteps.length) {
     if (problem) showFieldError(phoneField, problem);
   });
 
-  // "Reserve Standard" / "Reserve Premium" link to /contact?package=standard
-  // (or premium): the package is already chosen, so start at step 2.
+  // "Reserve Premium" / "Reserve Elite" link to /contact?package=premium
+  // (or elite): the package is already chosen, so start at step 2. Older links
+  // and ads may still say package=standard, which is now Premium.
   const packageFromLink = {
-    standard: "Standard Package - LKR 385,000",
-    premium: "Premium Package - LKR 600,000",
+    standard: "Premium Package - LKR 450,000",
+    premium: "Premium Package - LKR 450,000",
+    elite: "Elite Package - LKR 575,000",
   }[new URLSearchParams(location.search).get("package")];
 
   if (packageFromLink && allowedPackages.has(packageFromLink)) {
@@ -876,7 +878,7 @@ if (bookingForm && formSteps.length) {
     const whatsappMessage = [
       hasDeparted()
         ? "Assalamu Alaikum, I would like to book a call about your next Umrah group."
-        : "Assalamu Alaikum, I would like to book a call for the December Umrah 2026 package.",
+        : "Assalamu Alaikum, I would like to book a call for the January 2027 Umrah group.",
       "",
       `Name: ${fullName}`,
       `Phone: ${phoneNumber}`,
