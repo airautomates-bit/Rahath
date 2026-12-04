@@ -17,7 +17,7 @@
   "rewrites": [
     {
       "source": "/requested",
-      "destination": "/thank-you.html"
+      "destination": "/thank-you"
     }
   ],
   "headers": [

@@ -7,7 +7,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 
 // Bump this when index.css or index.js changes so browsers fetch the new files.
-const VERSION = "20261204-follow";
+const VERSION = "20261204-seo";
 
 // The smooth-scrolling library in vendor/lenis/. Change this if you replace it.
 const LENIS_VERSION = "1.3.27";
@@ -106,8 +106,16 @@ const notFoundHead = (html) =>
     .replace(/\n  <link rel="canonical"[^>]*>/, "")
     .replace("<head>\n", '<head>\n  <meta name="robots" content="noindex">\n');
 
+// The Tamil page is the packages page in Tamil, so each points to the other.
+const languageVersions = [
+  '<link rel="alternate" hreflang="en" href="https://www.rahathtours.com/packages">',
+  '<link rel="alternate" hreflang="ta" href="https://www.rahathtours.com/tamil">',
+  '<link rel="alternate" hreflang="x-default" href="https://www.rahathtours.com/packages">',
+].map((tag) => `\n  ${tag}`).join("");
+
 for (const page of pages) {
-  const values = { ...page, version: VERSION };
+  const alternates = page.path === "/packages" || page.path === "/tamil" ? languageVersions : "";
+  const values = { ...page, version: VERSION, alternates };
   const extras = (page.extras ?? []).map(partial).join("\n");
 
   const html = `<!DOCTYPE html>
