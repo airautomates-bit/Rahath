@@ -8895,3 +8895,253 @@ a.trust-item:hover strong {
   background: linear-gradient(135deg, #fff4d8 0%, #efcf8f 50%, #d6aa5e 100%);
   color: #071a35;
 }
+
+/* ================= FOLLOW US + GUIDE SOCIALS ================= */
+
+.guide-follow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+  margin: -12px 0 26px;
+}
+
+.guide-follow > span {
+  color: var(--editorial-muted, #697386);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.guide-follow a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 14px;
+  border: 1px solid var(--editorial-line, #e5eaf0);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--brand-navy, #0b1f3a);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: border-color .2s ease, transform .2s ease;
+}
+
+.guide-follow a:hover {
+  border-color: var(--brand-navy, #0b1f3a);
+  transform: translateY(-1px);
+}
+
+.guide-follow svg {
+  width: 16px;
+  height: 16px;
+}
+
+.follow-section {
+  padding: 96px 5vw;
+  background: #fff;
+}
+
+.follow-head {
+  max-width: 640px;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+.follow-head h2 {
+  color: var(--brand-navy, #0b1f3a);
+  font-size: clamp(32px, 3.8vw, 52px);
+  line-height: 1.02;
+  letter-spacing: -1.8px;
+}
+
+.follow-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.follow-card {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 30px;
+  border-radius: 24px;
+}
+
+.follow-card-rahath {
+  background:
+    radial-gradient(90% 60% at 100% 0%, rgba(90, 165, 240, .28) 0%, transparent 60%),
+    linear-gradient(150deg, #06132b 0%, #0d2f5f 60%, #1456a3 100%);
+  color: #fff;
+  box-shadow: 0 24px 60px rgba(10, 34, 70, .22);
+}
+
+.follow-card-arshad {
+  border: 1px solid var(--editorial-line, #e5eaf0);
+  background: var(--editorial-soft, #f6f8fb);
+  color: var(--brand-navy, #0b1f3a);
+}
+
+.follow-card-top {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.follow-avatar {
+  flex: 0 0 56px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #fff;
+}
+
+.follow-avatar-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(2.1);
+  transform-origin: 50% 24%;
+}
+
+.follow-card-rahath .follow-avatar {
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, .18);
+}
+
+.follow-avatar-photo {
+  overflow: hidden;
+  background: #2a2723;
+  box-shadow: 0 0 0 3px #fff, 0 0 0 4px var(--editorial-line, #e5eaf0);
+}
+
+.follow-card-kicker {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  opacity: .75;
+}
+
+.follow-card h3 {
+  font-size: 22px;
+  line-height: 1.2;
+  letter-spacing: -.5px;
+}
+
+.follow-card p {
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.follow-card-rahath p {
+  color: #cbd9e8;
+}
+
+.follow-card-arshad p {
+  color: var(--editorial-muted, #697386);
+}
+
+.follow-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: auto;
+}
+
+.follow-links a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  padding: 14px 16px;
+  border-radius: 16px;
+  font-weight: 750;
+  text-decoration: none;
+  transition: transform .2s ease, background .2s ease;
+}
+
+.follow-links a > span {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  font-size: 15px;
+}
+
+.follow-links small {
+  overflow: hidden;
+  font-size: 12px;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  opacity: .75;
+}
+
+.follow-links svg {
+  flex: 0 0 22px;
+  width: 22px;
+  height: 22px;
+}
+
+.follow-card-rahath .follow-links a {
+  background: rgba(255, 255, 255, .1);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .18);
+  color: #fff;
+}
+
+.follow-card-rahath .follow-links a:hover {
+  background: rgba(255, 255, 255, .18);
+}
+
+.follow-card-arshad .follow-links a {
+  background: #fff;
+  box-shadow: inset 0 0 0 1px var(--editorial-line, #e5eaf0);
+  color: var(--brand-navy, #0b1f3a);
+}
+
+.follow-card-arshad .follow-links a:hover {
+  box-shadow: inset 0 0 0 1px var(--brand-navy, #0b1f3a);
+}
+
+.follow-links a:hover {
+  transform: translateY(-2px);
+}
+
+@media (max-width: 860px) {
+  .follow-section {
+    padding: 64px 16px;
+  }
+
+  .follow-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .follow-card {
+    padding: 22px;
+  }
+}
+
+@media (max-width: 420px) {
+  .follow-links {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .guide-follow a,
+  .follow-links a {
+    transition: none;
+  }
+
+  .guide-follow a:hover,
+  .follow-links a:hover {
+    transform: none;
+  }
+}
+
