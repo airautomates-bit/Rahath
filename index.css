@@ -8814,3 +8814,84 @@ a.trust-item:hover strong {
   }
 }
 
+
+/* ================= ELITE PACKAGE ================= */
+/* Premium wears the deep navy card. Elite sits a level above it: a gradient
+   from midnight navy into Rahath blue, with gold light and gold details. */
+
+.package-offers .elite-card.package-card {
+  position: relative;
+  isolation: isolate;
+  background:
+    radial-gradient(110% 60% at 100% 100%, rgba(236, 194, 112, .42) 0%, transparent 58%),
+    radial-gradient(80% 55% at 0% 0%, rgba(90, 165, 240, .30) 0%, transparent 60%),
+    linear-gradient(160deg, #06132b 0%, #0d2f5f 32%, #1456a3 68%, #2f7fd0 100%);
+  box-shadow:
+    inset 0 0 0 1.5px rgba(244, 214, 150, .7),
+    0 30px 80px rgba(10, 34, 70, .38),
+    0 8px 24px rgba(184, 138, 62, .18);
+}
+
+/* A thin line of gold light along the top edge */
+.package-offers .elite-card.package-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 12%;
+  right: 12%;
+  z-index: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #f6dc9c 50%, transparent);
+  pointer-events: none;
+}
+
+.elite-card .package-media {
+  border-color: rgba(246, 220, 156, .55);
+}
+
+.elite-card .package-label {
+  background: linear-gradient(135deg, #fbecc6 0%, #e7c27a 55%, #c99a4c 100%);
+  color: #071a35;
+  box-shadow: 0 6px 18px rgba(201, 154, 76, .35);
+}
+
+.elite-card .package-tier-note {
+  color: #fbe6b4;
+}
+
+.elite-card .package-meta {
+  color: #f1e2bd;
+}
+
+.elite-card .package-meta span + span::before {
+  background: #e7c27a;
+}
+
+.elite-card .package-body > p {
+  color: #d6e3f2;
+}
+
+.elite-card .package-price-panel {
+  background: linear-gradient(135deg, #fffdf7 0%, #fbf1da 100%);
+  box-shadow: inset 0 0 0 1px rgba(201, 154, 76, .35);
+}
+
+.elite-card .package-price-panel span,
+.elite-card .package-price-panel small {
+  color: #8a6a35;
+}
+
+.elite-card .package-price-panel strong {
+  color: #071a35;
+}
+
+.package-offers .elite-card .package-btn {
+  background: linear-gradient(135deg, #fbecc6 0%, #e7c27a 50%, #c99a4c 100%);
+  color: #071a35;
+  box-shadow: 0 10px 26px rgba(201, 154, 76, .35);
+}
+
+.package-offers .elite-card .package-btn:hover {
+  background: linear-gradient(135deg, #fff4d8 0%, #efcf8f 50%, #d6aa5e 100%);
+  color: #071a35;
+}
