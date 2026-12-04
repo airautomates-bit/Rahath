@@ -966,3 +966,22 @@ if (privacyNote) {
     });
   });
 }
+
+// The office map on the contact page loads from Google only when someone
+// asks for it, so the page stays fast and Google sets no cookies before then.
+const officeMap = document.getElementById("officeMap");
+const officeMapButton = document.getElementById("officeMapButton");
+
+if (officeMap && officeMapButton) {
+  officeMapButton.addEventListener("click", () => {
+    const frame = document.createElement("iframe");
+    frame.src = officeMap.dataset.mapSrc;
+    frame.title = "Map showing the Rahath Tours & Travels office in Dehiwala";
+    frame.loading = "lazy";
+    frame.referrerPolicy = "strict-origin-when-cross-origin";
+    frame.allowFullscreen = true;
+    officeMap.replaceChildren(frame);
+    officeMap.classList.add("is-loaded");
+    frame.focus();
+  });
+}
