@@ -9213,6 +9213,15 @@ a.trust-item:hover strong {
   color: #17663a;
 }
 
+.departure-schedule-list li.is-ramadan {
+  border-color: #e7c27a;
+  background: linear-gradient(135deg, #fffaf0, #fff);
+}
+
+.departure-schedule-list li.is-ramadan .departure-schedule-month {
+  color: #8a5a12;
+}
+
 .departure-schedule > p {
   margin-top: 16px;
   color: var(--editorial-muted);
