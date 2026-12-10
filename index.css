@@ -9255,3 +9255,38 @@ a.trust-item:hover strong {
     white-space: normal;
   }
 }
+
+/* ================= REGISTRATION LINE ================= */
+
+.trust-registration {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  max-width: 1180px;
+  margin: 20px auto 0;
+  padding-top: 18px;
+  border-top: 1px solid var(--editorial-line);
+  color: var(--editorial-muted);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.trust-registration svg {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  color: #17663a;
+}
+
+@media (max-width: 640px) {
+  .trust-registration {
+    align-items: flex-start;
+    margin-top: 16px;
+    padding-top: 14px;
+    font-size: 13px;
+    text-align: left;
+  }
+}
