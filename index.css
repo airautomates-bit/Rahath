@@ -9290,3 +9290,17 @@ a.trust-item:hover strong {
     font-size: 13px;
   }
 }
+
+/* Mobile: the strip's inner dividers run edge to edge, like its bottom border. */
+@media (max-width: 760px) {
+  .trust-item:last-child {
+    margin-inline: -5vw;
+    padding-inline: 5vw;
+  }
+
+  .trust-registration {
+    max-width: none;
+    margin-inline: -5vw;
+    padding-inline: 5vw;
+  }
+}
