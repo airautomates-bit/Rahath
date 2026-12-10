@@ -9263,8 +9263,8 @@ a.trust-item:hover strong {
   align-items: center;
   justify-content: center;
   gap: 8px;
-  max-width: 1180px;
-  margin: 20px auto 0;
+  margin: 20px -5vw 0;
+  padding-inline: 5vw;
   padding-top: 18px;
   border-top: 1px solid var(--editorial-line);
   color: var(--editorial-muted);

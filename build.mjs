@@ -7,7 +7,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 
 // Bump this when index.css or index.js changes so browsers fetch the new files.
-const VERSION = "20261210-reg4";
+const VERSION = "20261210-reg5";
 
 // The smooth-scrolling library in vendor/lenis/. Change this if you replace it.
 const LENIS_VERSION = "1.3.27";
