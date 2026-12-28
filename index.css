@@ -93,15 +93,15 @@
 }
 
 .review-column:nth-child(1) {
-  --review-duration: 22s;
+  --review-duration: 30s;
 }
 
 .review-column:nth-child(2) {
-  --review-duration: 28s;
+  --review-duration: 34s;
 }
 
 .review-column:nth-child(3) {
-  --review-duration: 24s;
+  --review-duration: 32s;
 }
 
 .review-track {
@@ -129,6 +129,11 @@
   border-radius: 22px;
   background: #fff;
   box-shadow: 0 18px 54px rgba(11, 31, 58, 0.07);
+}
+
+/* The columns clip whatever leaves them, so a wide shadow shows as grey blocks. */
+.reviews-wall .google-review-card {
+  box-shadow: none;
 }
 
 .google-review-card:nth-child(even) {
