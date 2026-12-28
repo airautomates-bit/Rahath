@@ -7,7 +7,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 
 // Bump this when index.css or index.js changes so browsers fetch the new files.
-const VERSION = "20261210-reg5";
+const VERSION = "20261228-jan20";
 
 // The smooth-scrolling library in vendor/lenis/. Change this if you replace it.
 const LENIS_VERSION = "1.3.27";
@@ -20,7 +20,7 @@ const pages = [
     path: "/",
     ogimage: "photos/og-home.jpg",
     title: "Umrah Tours from Sri Lanka | Rahath Tours &amp; Travels",
-    description: "Umrah group tours from Sri Lanka. Our next group leaves on 13 January 2027. Premium and Elite packages with a guide, hotels, transport and meals.",
+    description: "Umrah group tours from Sri Lanka. Our next group leaves on 20 January 2027. Premium and Elite packages with a guide, hotels, transport and meals.",
   },
   {
     output: "packages.html",
@@ -29,7 +29,7 @@ const pages = [
     path: "/packages",
     ogimage: "photos/og-packages.jpg",
     title: "Umrah Packages 2027 | Rahath Tours &amp; Travels",
-    description: "Premium (LKR 450,000) and Elite (LKR 575,000) Umrah packages from Sri Lanka. The group leaves 13 January 2027 with hotels, transport, meals and a guide.",
+    description: "Premium (LKR 450,000) and Elite (LKR 575,000) Umrah packages from Sri Lanka. The group leaves 20 January 2027 with hotels, transport, meals and a guide.",
   },
   {
     output: "about.html",

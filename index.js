@@ -110,10 +110,10 @@ if (mobileCta) {
 // ================= HERO REAL-TIME COUNTDOWN =================
 
 // Change these two values whenever the next Umrah departure changes.
-const heroCountdownMonth = "13 January 2027";
+const heroCountdownMonth = "20 January 2027";
 
 // Use Sri Lanka time format: YYYY-MM-DDTHH:MM:SS+05:30
-const heroDepartureDate = "2027-01-13T08:00:00+05:30";
+const heroDepartureDate = "2027-01-20T08:00:00+05:30";
 
 const departureMonth = document.getElementById("departureMonth");
 const heroCountdownCard = document.querySelector(".hero-countdown-card");
