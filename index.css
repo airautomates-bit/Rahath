@@ -8686,6 +8686,10 @@ a.trust-item:hover strong {
   line-height: 1.7;
 }
 
+.office-details .office-landmark {
+  margin-top: 12px;
+}
+
 .office-details .office-links {
   display: flex;
   flex-wrap: wrap;
