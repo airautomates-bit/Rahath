@@ -93,15 +93,15 @@
 }
 
 .review-column:nth-child(1) {
-  --review-duration: 15s;
+  --review-duration: 22s;
 }
 
 .review-column:nth-child(2) {
-  --review-duration: 19s;
+  --review-duration: 28s;
 }
 
 .review-column:nth-child(3) {
-  --review-duration: 17s;
+  --review-duration: 24s;
 }
 
 .review-track {
@@ -140,6 +140,14 @@
   color: #f5ad24;
   font-size: 15px;
   letter-spacing: 2px;
+}
+
+/* Facebook reviews are recommendations, not star ratings. */
+.review-recommends {
+  margin-bottom: 18px;
+  color: #1456a3;
+  font-size: 14px;
+  font-weight: 700;
 }
 
 .google-review-card > p {
